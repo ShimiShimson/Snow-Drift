@@ -1,0 +1,6 @@
+{
+  "name": "FrostDrift",
+  "description": "A cozy 3D isometric snow-plowing game where you clear snow-covered town blocks against the clock, chain clean-drift combo multipliers, and unlock plow upgrades between rounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
